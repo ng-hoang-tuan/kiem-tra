@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- App kiểm tra (Nguồn đề) — trang làm bài trên GitHub Pages — Phiên bản 11/12/2026
+<!-- App kiểm tra (Nguồn đề) — trang làm bài trên GitHub Pages — Phiên bản 11/12/2026 – lần 2 (config.js luôn tải mới)
      Dựa trên Index.html bản "08/12/2026 – lần 2". Khác bản Apps Script: gọi máy chủ qua mạng (fetch tới link /exec
      ghi trong config.js) thay cho google.script.run; không còn khung iframe và dòng thông báo màu xanh của Google. -->
 <html lang="vi">
@@ -10,7 +10,10 @@
 <title>Bài kiểm tra</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script src="config.js?v=20261211"></script>
+<script>
+  // Luôn tải config.js mới nhất (thêm số thời gian vào link), để sửa link /exec trên GitHub là có hiệu lực ngay, không phải Ctrl + F5.
+  document.write('<script src="config.js?t=' + Date.now() + '"><\/script>');
+</script>
 <style>
   :root { --mau: #1f4e79; --nen: #f6f7f9; --vien: #d9dde3; --chu: #1d2329; --phu: #5b6672; --dung: #1e7a3c; }
   * { box-sizing: border-box; }
