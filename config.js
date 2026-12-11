@@ -3,5 +3,5 @@
 // Link này lấy ở: Apps Script → Triển khai → Quản lý các lần triển khai → lần triển khai dành cho GitHub → URL ứng dụng web.
 // Đổi sang dự án Apps Script khác (ví dụ từ bản sao thử nghiệm sang dự án chính) chỉ cần sửa dòng này.
 window.CAU_HINH_APP = {
-  API: 'DAN_LINK_EXEC_VAO_DAY'
+  API: 'https://script.google.com/macros/s/AKfycby0lKnm9tm_BlE_Q1nfVFTJTaoazB7xF8lMhXjl5Aw6uTlyWlpSm42CFyZMzzL_0LVXwA/exec'
 };
